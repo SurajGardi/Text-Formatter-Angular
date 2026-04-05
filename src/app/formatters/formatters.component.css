@@ -1,0 +1,73 @@
+/* Host takes full height */
+:host {
+  display: block;
+  height: 100%;
+}
+
+/* Right panel main container */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #cfcfcf;
+  padding: 15px;
+  border: 1px solid #c5c5c5;
+  box-sizing: border-box;
+}
+
+/* ===== TOP: Stats box ===== */
+.stats-box {
+  background: #7a7a7a;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* ===== MIDDLE: Buttons grid (GROWS) ===== */
+.buttons-box {
+  flex: 1;                    /* 🔑 KEY LINE */
+  background: #bdbdbd;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 15px;
+  overflow-y: auto;           /* optional scroll */
+}
+
+/* Buttons */
+.buttons-box button {
+  padding: 8px;
+  border: none;
+  background: #e6e6e6;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.buttons-box button:hover {
+  background: #d6d6d6;
+}
+
+/* ===== BOTTOM: Icon row ===== */
+.icon-row {
+  background: #bdbdbd;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Icon buttons */
+.icon-row button {
+  width: 32px;
+  height: 32px;
+  background: #ffffff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.icon-row button:hover {
+  background: #e4e4e4;
+}

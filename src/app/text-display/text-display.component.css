@@ -1,0 +1,65 @@
+/* Left panel container */
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #ededed;
+  padding: 15px;
+  border: 1px solid #c5c5c5;
+  box-sizing: border-box;
+}
+
+/* Individual text box */
+.text-box {
+  flex: 1;                       /* KEY */
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #bcbcbc;
+  margin-bottom: 15px;
+}
+
+.text-box:last-child {
+  margin-bottom: 0;
+}
+
+/* Box title */
+.box-title {
+  background: #ffffff;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #ffffff;
+}
+
+/* Input styling */
+.text-box input,
+.text-box textarea {
+  flex: 1;                       /* KEY */
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  background: #ffffff;
+  resize: none;
+}
+
+/* Text formatting classes */
+.boldText {
+  font-weight: bold;
+}
+
+.italicText {
+  font-style: italic;
+}
+
+.underlineText {
+  text-decoration: underline;
+}
+
+/* Focus effect */
+.text-box:focus-within {
+  border-color: #888;
+}
